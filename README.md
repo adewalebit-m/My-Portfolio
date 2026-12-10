@@ -1,63 +1,51 @@
-# Engineering Portfolio
+# Adewale Ebitigha | Engineering Portfolio
 
-A simple, responsive Next.js portfolio starter with a clean, professional design.
+Welcome to my engineering portfolio! This repository contains the source code for my personal portfolio website, showcasing my engineering projects, technical skills, certifications, and experience.
 
-## 1. Run it on your computer
+## About Me
 
-Install Node.js (LTS) from https://nodejs.org, then open this folder in VS Code.
+I am a Mechanical Engineering student at Covenant University with a strong interest in robotics, mechanical design, automation, and intelligent engineering systems.
 
-Open the VS Code terminal and run:
+I enjoy exploring how engineering principles, programming, and technology can be combined to design and develop practical solutions to real-world problems.
 
-```bash
-npm install
-npm run dev
-```
+My goal is to grow as an engineer, gain hands-on industry experience, and contribute to the development of innovative engineering solutions.
 
-Open http://localhost:3000 in your browser.
+## Areas of Interest
 
-## 2. Add your own images
+- Robotics and Mechatronics
+- Mechanical Design and CAD Modelling
+- Automation and Control Systems
+- Engineering Simulation
+- Embedded Systems and Arduino
+- Programming and Intelligent Systems
 
-Open `public/images/`. The SVG files are temporary placeholders.
+## Featured Projects
 
-To replace one:
-- Add your real image to `public/images/`.
-- Either give it the same filename as the placeholder, or change the matching `image` path in `app/page.tsx`.
-- Recommended formats: `.webp`, `.jpg` or `.png`.
-- Use clear, high-resolution images. Avoid screenshots with unnecessary desktop clutter.
+Some of the projects featured in my portfolio include:
 
-Project image paths are near the top of `app/page.tsx`, inside the `projects` array.
+- **3-Link Robotic Arm Simulation:** A Python-based simulation exploring robotic arm kinematics and motion.
+- **V6 Engine Modelling:** Mechanical modelling of engine components and assemblies using CAD software.
+- **Obstacle Avoidance Robot:** An Arduino-based robotics project exploring autonomous navigation and sensor integration.
+- **HydroSweep:** A sustainable engineering solution designed to address plastic waste accumulation in drainage systems.
 
-## 3. Personalise the content
+## Technical Skills
 
-Open `app/page.tsx` and update:
-- The introduction and About section.
-- Project descriptions and tools.
-- GDG, VROX and SWEP dates/responsibilities.
-- Certifications.
-- Email, LinkedIn and GitHub links.
+- **CAD & Design:** SolidWorks, Fusion 360
+- **Programming:** Python, Arduino C++
+- **Robotics & Embedded Systems:** Arduino, Servo Control, Robotics Simulation
+- **Manufacturing:** Fusion 360 CAM
 
-Only claim skills, results and responsibilities that accurately reflect your experience.
+## Portfolio Website
 
-## 4. Add your CV
+The website showcases my engineering journey, projects, technical capabilities, certifications, and professional experience.
 
-Place your PDF in the `public` folder and name it:
+## Connect With Me
 
-`Adewale-Ebitigha-CV.pdf`
+- **LinkedIn:** [Adewale Ebitigha](https://www.linkedin.com/in/adewale-ebitigha-17a49b399/)
+- **GitHub:** [My GitHub Profile](https://github.com/adewalebit-m)
 
-The download link is already set up in the Contact section.
+I am always interested in connecting with engineers, developers, innovators, and organizations working on meaningful engineering projects.
 
-## 5. Publish with Vercel
+---
 
-1. Create a GitHub repository and push this project to it.
-2. Sign in at https://vercel.com using GitHub.
-3. Select **Add New → Project** and import your repository.
-4. Click **Deploy**.
-5. In Vercel project settings, change the project name to an available name you want, such as `adewale-ebitigha`.
-
-Vercel will provide a `*.vercel.app` address.
-
-## Notes
-
-- This is a starter version; it does not include a CMS or contact form backend.
-- The contact button opens the visitor's email application.
-- The site is responsive for desktop and mobile.
+*Designed and developed by Adewale Ebitigha.*
