@@ -327,13 +327,17 @@ export default function Home() {
             I&apos;m interested in connecting with people working in mechanical
             engineering, robotics, automation and manufacturing.
           </p>
-          <a className="button button-light" href="https://www.linkedin.com/in/adewale-ebitigha-17a49b399/">
-            Reach Out <span>↗</span>
+          <a
+             href="https://mail.google.com/mail/?view=cm&fs=1&to=adewalebit@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            adewalebit@gmail.com
           </a>
           <div className="contact-links">
             <a href="https://www.linkedin.com/in/adewale-ebitigha-17a49b399/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
             <a href="https://github.com/adewalebit-m" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="/Adewale-Ebitigha-CV.pdf" target="_blank" rel="noreferrer">Download CV ↗</a>
+            <a href="/Adewale_Ebitigha_CV.pdf" target="_blank" rel="noreferrer">Download CV ↗</a>
           </div>
           <p className="placeholder-note contact-note">
             
